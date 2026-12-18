@@ -2,7 +2,7 @@
 
 Scripts, outputs and raw snapshots behind the article of the same name.
 
-Article: MEDIUM LINK (added once published)
+Article: https://medium.com/@allenwriter03/which-evm-chains-offer-confidential-transactions-for-institutions-e89bb90a98b2
 
 All three runs are **read-only**: no wallet, no private key, nothing signed or sent. Python 3, standard library only.
 
